@@ -2,7 +2,7 @@
 <html lang="en-us">
     <head>
         <meta charset="utf-8" />
-        <title>Full Screen Mario</title>
+        <title>NICE SHOT ARCADE — Mario</title>
         <meta name="keywords" content="fullscreenmario, full, screen, mario, javascript, html5, gaming, online, online game, fun, distraction" />
         <meta name="description" content="FullScreenMario is a free HTML5 remake of Nintendo's original Super Mario Bros. Play it here!" />
 
@@ -11,9 +11,9 @@
         <!-- /build -->
 
         <link rel="shortcut icon" href="Theme/Mario.gif">
-    </head>
+    <meta name="viewport" content="width=device-width, initial-scale=1"><style>html,body{width:100%;height:100%;overflow:hidden!important;background:#000}header,#controls,.section-text{display:none!important}#game{position:fixed;inset:0;min-height:0!important;overflow:hidden}#game canvas{image-rendering:pixelated}#arcade-back{position:fixed;z-index:9999;bottom:8px;right:8px;opacity:.25;font:12px system-ui;background:#000;color:white;padding:8px;border-radius:6px}#arcade-back:hover{opacity:1}</style></head>
 
-    <body>
+    <body><a id="arcade-back" href="./">↩ NICE SHOT</a>
         <header>
             <img src="Theme/Header.gif" alt="FullScreenMario.com" />
             <div id="header-right">
@@ -108,7 +108,7 @@
         <!-- /build -->
 
         <!-- build:js index.min.js -->
-        <script src="index.js"></script>
+        <script>document.onreadystatechange=function(){if(document.readyState!=="complete")return;var settings=FullScreenMario.prototype.settings.ui;for(var k in settings.sizes){settings.sizes[k].width=window.innerWidth;settings.sizes[k].height=window.innerHeight;settings.sizes[k].fullscreen=false;}new UserWrappr(FullScreenMario.prototype.proliferate({GameStartrConstructor:FullScreenMario},settings,true));};</script>
         <!-- /build -->
     </body>
 </html>
