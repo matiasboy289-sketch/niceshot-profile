@@ -1,0 +1,115 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NICE SHOT — Metal Slug 3</title><style>html,body,#game{margin:0;width:100%;height:100%;background:#000;color:white;overflow:hidden;font:15px system-ui}#status{position:fixed;inset:0;display:grid;place-content:center;text-align:center;pointer-events:none}a{position:fixed;left:12px;top:12px;z-index:99999;color:white;background:#151515b0;padding:9px;border-radius:8px;text-decoration:none} #keys-help{position:fixed;left:12px;top:58px;z-index:99999;background:#151515e8;padding:10px;border-radius:8px;color:white}#keys-help summary{cursor:pointer}#keys-help p{line-height:1.7}</style><div id="game"></div><div id="status">Cargando Metal Slug 3…</div><a href="./">↩ NICE SHOT</a><details id="keys-help"><summary>Controles</summary><p>W · Arriba<br>A · Izquierda<br>S · Abajo<br>D · Derecha<br>Num 4 · Disparar<br>Num 5 · Saltar<br>Num 6 · Granada<br>V · Insertar moneda<br>Enter · Iniciar</p></details><script>async function load(p){const r=await fetch('./arcade-roms/'+p);if(!r.ok)throw Error(p+' HTTP '+r.status);return r.arrayBuffer()}async function boot(){try{window.EJS_player='#game';window.EJS_core='fbneo';window.EJS_gameName='mslug3';window.EJS_pathtodata='https://cdn.emulatorjs.org/4.2.3/data/';window.EJS_startOnLoaded=true;window.EJS_language='es-ES';window.EJS_defaultControls={
+            0: {
+                0: {
+                    "value": "x",
+                    "value2": "BUTTON_2"
+                },
+                1: {
+                    "value": "s",
+                    "value2": "BUTTON_4"
+                },
+                2: {
+                    "value": "v",
+                    "value2": "SELECT"
+                },
+                3: {
+                    "value": "enter",
+                    "value2": "START"
+                },
+                4: {
+                    "value": "up arrow",
+                    "value2": "DPAD_UP"
+                },
+                5: {
+                    "value": "down arrow",
+                    "value2": "DPAD_DOWN"
+                },
+                6: {
+                    "value": "left arrow",
+                    "value2": "DPAD_LEFT"
+                },
+                7: {
+                    "value": "right arrow",
+                    "value2": "DPAD_RIGHT"
+                },
+                8: {
+                    "value": "z",
+                    "value2": "BUTTON_1"
+                },
+                9: {
+                    "value": "a",
+                    "value2": "BUTTON_3"
+                },
+                10: {
+                    "value": "q",
+                    "value2": "LEFT_TOP_SHOULDER"
+                },
+                11: {
+                    "value": "e",
+                    "value2": "RIGHT_TOP_SHOULDER"
+                },
+                12: {
+                    "value": "tab",
+                    "value2": "LEFT_BOTTOM_SHOULDER"
+                },
+                13: {
+                    "value": "r",
+                    "value2": "RIGHT_BOTTOM_SHOULDER"
+                },
+                14: {
+                    "value": "",
+                    "value2": "LEFT_STICK",
+                },
+                15: {
+                    "value": "",
+                    "value2": "RIGHT_STICK",
+                },
+                16: {
+                    "value": "h",
+                    "value2": "LEFT_STICK_X:+1"
+                },
+                17: {
+                    "value": "f",
+                    "value2": "LEFT_STICK_X:-1"
+                },
+                18: {
+                    "value": "g",
+                    "value2": "LEFT_STICK_Y:+1"
+                },
+                19: {
+                    "value": "t",
+                    "value2": "LEFT_STICK_Y:-1"
+                },
+                20: {
+                    "value": "l",
+                    "value2": "RIGHT_STICK_X:+1"
+                },
+                21: {
+                    "value": "j",
+                    "value2": "RIGHT_STICK_X:-1"
+                },
+                22: {
+                    "value": "k",
+                    "value2": "RIGHT_STICK_Y:+1"
+                },
+                23: {
+                    "value": "i",
+                    "value2": "RIGHT_STICK_Y:-1"
+                },
+                24: {
+                    "value": "1"
+                },
+                25: {
+                    "value": "2"
+                },
+                26: {
+                    "value": "3"
+                },
+                27: {},
+                28: {},
+                29: {},
+            },
+            1: {},
+            2: {},
+            3: {}
+        };Object.entries({0:'numpad 5',1:'',2:'v',3:'enter',4:'w',5:'s',6:'a',7:'d',8:'numpad 4',9:'numpad 6'}).forEach(([id,key])=>window.EJS_defaultControls[0][id].value=key);const parts=await Promise.all([load('mslug3.part0'),load('mslug3.part1'),load('mslug3.part2'),load('mslug3.part3')]);window.EJS_gameUrl=URL.createObjectURL(new Blob(parts,{type:'application/zip'}));window.EJS_gameUrl=window.EJS_gameUrl+'#mslug3.zip';window.EJS_gameName='mslug3.zip';window.EJS_externalFiles={'/mslug3.zip':window.EJS_gameUrl};window.EJS_onGameStart=function(){document.getElementById('status').style.display='none'};let s=document.createElement('script');s.src=EJS_pathtodata+'loader.js';s.onload=()=>document.getElementById('status').style.display='none';s.onerror=()=>document.getElementById('status').textContent='No se pudo cargar el emulador.';document.body.appendChild(s)}catch(e){document.getElementById('status').textContent='Error de carga: '+e.message}}boot();</script></html>
