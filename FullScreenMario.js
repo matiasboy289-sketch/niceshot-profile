@@ -4069,7 +4069,7 @@ var FullScreenMario = (function(GameStartr) {
         thing.EightBitter.shiftVert(thing, thing.yvel);
         
         // If the player is resting on this and this is alive, move the player
-        if (thing === thing.EightBitter.player.resting && thing.EightBitter.player.alive) {
+        if (thing.EightBitter.player && thing === thing.EightBitter.player.resting && thing.EightBitter.player.alive) {
             thing.EightBitter.setBottom(thing.EightBitter.player, thing.top);
             thing.EightBitter.shiftHoriz(thing.EightBitter.player, thing.xvel);
             
@@ -7769,7 +7769,13 @@ var FullScreenMario = (function(GameStartr) {
                 "y": levels[i],
                 "width": width,
                 "yvel": yvel,
-                "movement": scope.movePlatformSpawn
+                "movement": scope.movePlatformSpawn,
+                "falling": false,
+                "onThingAdded": function (platform) {
+                    platform.yvel = yvel;
+                    platform.xvel = 0;
+                    platform.movement = platform.EightBitter.movePlatformSpawn;
+                }
             });
         }
         
